@@ -1,0 +1,12 @@
+flwr==1.8.0
+pandas
+numpy
+scikit-learn
+modAL
+econml
+sdv
+streamlit
+matplotlib
+langgraph
+openai
+tqdm
